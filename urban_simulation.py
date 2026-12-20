@@ -1,10 +1,15 @@
 
 """
-EcoTwin: Reinforcement Learning for Urban Carbon Dispersal
+Project: EcoTwin - Reinforcement Learning for Urban Carbon Dispersal
 Module: Urban Simulation, Prediction and Model Evaluation
 
-This module provides a simplified synthetic urban carbon
-dispersion environment and compares different strategies.
+Developer contribution:
+1. Urban carbon concentration simulation
+2. Wind-based carbon transport
+3. Carbon diffusion modelling
+4. Baseline and intervention comparison
+5. Urban carbon hotspot detection
+6. Model performance evaluation
 """
 
 import numpy as np
@@ -19,10 +24,11 @@ class UrbanCarbonSimulator:
         self.grid_size = grid_size
         self.rng = np.random.default_rng(seed)
 
-        # Synthetic urban traffic and industrial emission sources
+        # Generate synthetic urban environmental conditions
         self.traffic = self.rng.uniform(
             0.2, 1.0, (grid_size, grid_size)
         )
+
         self.industrial = self.rng.uniform(
             0.0, 0.5, (grid_size, grid_size)
         )
@@ -35,17 +41,20 @@ class UrbanCarbonSimulator:
         self.wind_direction = "east"
         self.time_step = 0
 
-        # Available mitigation levels for the simulation
+        # Available mitigation levels
         self.mitigation_levels = [0.0, 0.15, 0.30, 0.45]
 
     def reset(self):
-        """Reset the simulation to its initial conditions."""
+        """Reset the urban environment."""
+
         self.concentration = np.zeros(
             (self.grid_size, self.grid_size)
         )
+
         self.time_step = 0
 
         self.wind_speed = self.rng.uniform(0.2, 1.0)
+
         self.wind_direction = self.rng.choice(
             ["east", "west", "north", "south"]
         )
@@ -53,7 +62,8 @@ class UrbanCarbonSimulator:
         return self.get_state()
 
     def get_state(self):
-        """Return environmental observations for the agent."""
+        """Return the current environmental state."""
+
         return np.array([
             np.mean(self.concentration),
             np.max(self.concentration),
@@ -63,28 +73,43 @@ class UrbanCarbonSimulator:
         ], dtype=np.float32)
 
     def calculate_emissions(self, mitigation):
-        """Calculate emissions after applying mitigation."""
+        """Calculate emissions after mitigation."""
+
         base_emissions = (
-            self.traffic * 0.8 +
-            self.industrial * 0.6
+            self.traffic * 0.8
+            + self.industrial * 0.6
         )
 
         return base_emissions * (1 - mitigation)
 
     def apply_wind(self, concentration):
-        """Simulate simplified directional wind transport."""
+        """Simulate directional wind-based carbon transport."""
+
         shifted = concentration.copy()
 
         if self.wind_direction == "east":
-            shifted = np.roll(concentration, 1, axis=1)
-        elif self.wind_direction == "west":
-            shifted = np.roll(concentration, -1, axis=1)
-        elif self.wind_direction == "north":
-            shifted = np.roll(concentration, -1, axis=0)
-        else:
-            shifted = np.roll(concentration, 1, axis=0)
+            shifted = np.roll(
+                concentration, 1, axis=1
+            )
 
-        transport = min(self.wind_speed * 0.15, 0.15)
+        elif self.wind_direction == "west":
+            shifted = np.roll(
+                concentration, -1, axis=1
+            )
+
+        elif self.wind_direction == "north":
+            shifted = np.roll(
+                concentration, -1, axis=0
+            )
+
+        elif self.wind_direction == "south":
+            shifted = np.roll(
+                concentration, 1, axis=0
+            )
+
+        transport = min(
+            self.wind_speed * 0.15, 0.15
+        )
 
         return (
             concentration * (1 - transport)
@@ -92,7 +117,8 @@ class UrbanCarbonSimulator:
         )
 
     def apply_diffusion(self, concentration):
-        """Spread carbon concentration across neighboring zones."""
+        """Spread concentration across neighboring urban zones."""
+
         neighbors = (
             np.roll(concentration, 1, axis=0)
             + np.roll(concentration, -1, axis=0)
@@ -102,40 +128,46 @@ class UrbanCarbonSimulator:
 
         diffusion_rate = 0.12
 
-        return (
+        updated = (
             concentration * (1 - diffusion_rate)
             + neighbors * diffusion_rate
         )
 
-    def step(self, action=0):
-        """
-        Perform one simulation step.
+        return updated
 
-        Actions:
-        0 = No mitigation
-        1 = Low mitigation
-        2 = Medium mitigation
-        3 = High mitigation
-        """
-        if action not in range(len(self.mitigation_levels)):
-            raise ValueError("Action must be between 0 and 3.")
+    def step(self, action=0):
+        """Perform one urban simulation step."""
+
+        if action not in range(
+            len(self.mitigation_levels)
+        ):
+            raise ValueError(
+                "Action must be between 0 and 3."
+            )
 
         mitigation = self.mitigation_levels[action]
 
-        # Calculate new emissions
-        emissions = self.calculate_emissions(mitigation)
+        # Calculate carbon emissions
+        emissions = self.calculate_emissions(
+            mitigation
+        )
 
         # Add emissions to the urban environment
         updated = self.concentration + emissions
 
-        # Simulate wind transport and diffusion
+        # Apply wind transport
         updated = self.apply_wind(updated)
+
+        # Apply carbon diffusion
         updated = self.apply_diffusion(updated)
 
         # Simplified natural atmospheric removal
         updated *= 0.97
 
-        self.concentration = np.maximum(updated, 0)
+        self.concentration = np.maximum(
+            updated, 0
+        )
+
         self.time_step += 1
 
         observation = self.get_state()
@@ -152,36 +184,42 @@ class UrbanCarbonSimulator:
 
 
 def run_episode(simulator, policy, steps=100):
-    """Run one simulation using a specified action policy."""
+    """Run an urban simulation using a selected policy."""
+
     simulator.reset()
+
     results = []
 
     for _ in range(steps):
+
         state = simulator.get_state()
+
         action = policy(state)
 
         _, info = simulator.step(action)
+
         results.append(info)
 
     return pd.DataFrame(results)
 
 
 def baseline_policy(state):
-    """Baseline strategy: operate without mitigation."""
+    """Baseline strategy without mitigation."""
+
     return 0
 
 
 def heuristic_policy(state):
-    """
-    Demonstration strategy based on average concentration.
-    This is not an RL agent; it can be replaced by Member 2's model.
-    """
+    """Demonstration intervention strategy."""
+
     average_co2 = state[0]
 
     if average_co2 > 15:
         return 3
+
     elif average_co2 > 10:
         return 2
+
     elif average_co2 > 5:
         return 1
 
@@ -189,18 +227,31 @@ def heuristic_policy(state):
 
 
 def evaluate_results(baseline, intervention):
-    """Calculate performance metrics for both strategies."""
-    baseline_average = baseline["average_co2"].mean()
-    intervention_average = intervention["average_co2"].mean()
+    """Evaluate and compare simulation performance."""
 
-    baseline_peak = baseline["maximum_co2"].max()
-    intervention_peak = intervention["maximum_co2"].max()
+    baseline_average = baseline[
+        "average_co2"
+    ].mean()
 
-    reduction = (
-        (baseline_average - intervention_average)
-        / baseline_average * 100
-        if baseline_average > 0 else 0
-    )
+    intervention_average = intervention[
+        "average_co2"
+    ].mean()
+
+    baseline_peak = baseline[
+        "maximum_co2"
+    ].max()
+
+    intervention_peak = intervention[
+        "maximum_co2"
+    ].max()
+
+    if baseline_average > 0:
+        reduction = (
+            (baseline_average - intervention_average)
+            / baseline_average
+        ) * 100
+    else:
+        reduction = 0
 
     metrics = {
         "Baseline Average CO2": baseline_average,
@@ -213,8 +264,84 @@ def evaluate_results(baseline, intervention):
     return metrics
 
 
+def identify_carbon_hotspots(
+    simulator, strategy_name
+):
+    """Identify the top 10 carbon concentration hotspots."""
+
+    concentration_grid = simulator.concentration
+
+    hotspot_records = []
+
+    for row in range(simulator.grid_size):
+
+        for col in range(simulator.grid_size):
+
+            concentration = concentration_grid[
+                row, col
+            ]
+
+            hotspot_records.append({
+                "Strategy": strategy_name,
+                "Zone": f"Zone_{row}_{col}",
+                "Row": row,
+                "Column": col,
+                "CO2_Concentration": concentration
+            })
+
+    hotspot_df = pd.DataFrame(
+        hotspot_records
+    )
+
+    hotspot_df = hotspot_df.sort_values(
+        by="CO2_Concentration",
+        ascending=False
+    )
+
+    return hotspot_df.head(10)
+
+
+def compare_carbon_hotspots(
+    baseline_simulator,
+    intervention_simulator
+):
+    """Compare carbon hotspots under both strategies."""
+
+    baseline_hotspots = identify_carbon_hotspots(
+        baseline_simulator,
+        "Baseline"
+    )
+
+    intervention_hotspots = identify_carbon_hotspots(
+        intervention_simulator,
+        "Intervention"
+    )
+
+    comparison = pd.concat(
+        [
+            baseline_hotspots,
+            intervention_hotspots
+        ],
+        ignore_index=True
+    )
+
+    comparison.to_csv(
+        "urban_carbon_hotspots.csv",
+        index=False
+    )
+
+    print("\n========== TOP CARBON HOTSPOTS ==========")
+
+    print(
+        comparison.to_string(index=False)
+    )
+
+    return comparison
+
+
 def plot_comparison(baseline, intervention):
-    """Visualize the simulation and comparison results."""
+    """Plot average carbon concentration over time."""
+
     plt.figure(figsize=(11, 5))
 
     plt.plot(
@@ -231,47 +358,114 @@ def plot_comparison(baseline, intervention):
         linewidth=2
     )
 
-    plt.title("Urban Carbon Concentration Comparison")
+    plt.title(
+        "Urban Carbon Concentration Comparison"
+    )
+
     plt.xlabel("Simulation Time Step")
-    plt.ylabel("Average Simulated CO2 Concentration")
+
+    plt.ylabel(
+        "Average Simulated CO2 Concentration"
+    )
+
     plt.legend()
+
     plt.grid(True, alpha=0.3)
+
     plt.tight_layout()
 
-    plt.savefig("carbon_comparison.png", dpi=300)
+    plt.savefig(
+        "carbon_comparison.png",
+        dpi=300
+    )
+
+    plt.show()
+
+
+def plot_hotspot_maps(
+    baseline_simulator,
+    intervention_simulator
+):
+    """Visualize the urban concentration distribution."""
+
+    fig, axes = plt.subplots(
+        1, 2, figsize=(12, 5)
+    )
+
+    baseline_image = axes[0].imshow(
+        baseline_simulator.concentration,
+        cmap="Reds",
+        origin="lower"
+    )
+
+    axes[0].set_title(
+        "Baseline Carbon Distribution"
+    )
+
+    axes[0].set_xlabel("Urban Grid Column")
+    axes[0].set_ylabel("Urban Grid Row")
+
+    intervention_image = axes[1].imshow(
+        intervention_simulator.concentration,
+        cmap="Reds",
+        origin="lower"
+    )
+
+    axes[1].set_title(
+        "Intervention Carbon Distribution"
+    )
+
+    axes[1].set_xlabel("Urban Grid Column")
+    axes[1].set_ylabel("Urban Grid Row")
+
+    fig.colorbar(
+        intervention_image,
+        ax=axes,
+        label="Simulated CO2 Concentration"
+    )
+
+    plt.tight_layout()
+
+    plt.savefig(
+        "urban_hotspot_maps.png",
+        dpi=300
+    )
+
     plt.show()
 
 
 def main():
-    """Execute simulation, evaluation and visualization."""
+    """Execute the complete EcoTwin simulation."""
 
-    simulator = UrbanCarbonSimulator(
+    print("Starting EcoTwin Urban Carbon Simulation...")
+
+    # Initialize baseline simulator
+    baseline_simulator = UrbanCarbonSimulator(
         grid_size=10,
         seed=42
     )
 
-    print("Starting EcoTwin Urban Simulation...")
-
-    # Run baseline simulation
-    baseline_results = run_episode(
-        simulator,
-        baseline_policy,
-        steps=100
-    )
-
-    # Run intervention simulation with the same initial seed
+    # Initialize intervention simulator
     intervention_simulator = UrbanCarbonSimulator(
         grid_size=10,
         seed=42
     )
 
+    # Run baseline strategy
+    baseline_results = run_episode(
+        baseline_simulator,
+        baseline_policy,
+        steps=100
+    )
+
+    # Run intervention strategy
     intervention_results = run_episode(
         intervention_simulator,
         heuristic_policy,
         steps=100
     )
 
-    # Evaluate both strategies
+    # Evaluate model performance
     metrics = evaluate_results(
         baseline_results,
         intervention_results
@@ -280,9 +474,12 @@ def main():
     print("\n========== MODEL EVALUATION ==========")
 
     for metric, value in metrics.items():
-        print(f"{metric}: {value:.2f}")
 
-    # Save simulation data
+        print(
+            f"{metric}: {value:.2f}"
+        )
+
+    # Save simulation results
     baseline_results.to_csv(
         "baseline_results.csv",
         index=False
@@ -293,9 +490,18 @@ def main():
         index=False
     )
 
-    pd.DataFrame([metrics]).to_csv(
+    # Save evaluation metrics
+    pd.DataFrame(
+        [metrics]
+    ).to_csv(
         "evaluation_metrics.csv",
         index=False
+    )
+
+    # Identify urban carbon hotspots
+    hotspot_results = compare_carbon_hotspots(
+        baseline_simulator,
+        intervention_simulator
     )
 
     # Generate comparison graph
@@ -304,8 +510,22 @@ def main():
         intervention_results
     )
 
-    print("\nSimulation completed successfully!")
-    print("Results and graphs have been saved.")
+    # Generate spatial hotspot maps
+    plot_hotspot_maps(
+        baseline_simulator,
+        intervention_simulator
+    )
+
+    print("\n========== GENERATED FILES ==========")
+
+    print("1. baseline_results.csv")
+    print("2. intervention_results.csv")
+    print("3. evaluation_metrics.csv")
+    print("4. urban_carbon_hotspots.csv")
+    print("5. carbon_comparison.png")
+    print("6. urban_hotspot_maps.png")
+
+    print("\nEcoTwin simulation completed successfully!")
 
 
 if __name__ == "__main__":
