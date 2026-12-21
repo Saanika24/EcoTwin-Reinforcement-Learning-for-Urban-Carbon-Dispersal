@@ -1,0 +1,6 @@
+Scenario,Baseline Average CO2,Intervention Average CO2,Baseline Peak CO2,Intervention Peak CO2,Reduction Percentage
+Normal Conditions,13.913547,10.779638,21.789465,15.486388,22.52415
+Heavy Traffic,22.353779,14.594044,35.80751,20.224379,34.713303
+High Industrial Emissions,16.60415,12.335535,25.879784,17.138157,25.708124
+Low Wind Conditions,13.913547,10.779638,22.78439,16.189745,22.52415
+High Wind Conditions,13.913547,10.779638,22.183983,15.772894,22.52415

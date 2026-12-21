@@ -1,0 +1,1001 @@
+scenario,time_step,average_co2,maximum_co2,mitigation,action,strategy
+Normal Conditions,1,0.60315186,0.95653415,0.0,0,Baseline
+Normal Conditions,2,1.188209,1.8324614,0.0,0,Baseline
+Normal Conditions,3,1.7557147,2.6420574,0.0,0,Baseline
+Normal Conditions,4,2.306195,3.395902,0.0,0,Baseline
+Normal Conditions,5,2.840161,4.1019807,0.0,0,Baseline
+Normal Conditions,6,3.358108,4.76644,0.0,0,Baseline
+Normal Conditions,7,3.8605165,5.3941007,0.0,0,Baseline
+Normal Conditions,8,4.3478527,5.98882,0.0,0,Baseline
+Normal Conditions,9,4.820569,6.5537415,0.0,0,Baseline
+Normal Conditions,10,5.2791038,7.0914726,0.0,0,Baseline
+Normal Conditions,11,5.7238827,7.6042137,0.0,0,Baseline
+Normal Conditions,12,6.155318,8.093848,0.0,0,Baseline
+Normal Conditions,13,6.57381,8.562013,0.0,0,Baseline
+Normal Conditions,14,6.979748,9.010145,0.0,0,Baseline
+Normal Conditions,15,7.373507,9.439523,0.0,0,Baseline
+Normal Conditions,16,7.7554536,9.851292,0.0,0,Baseline
+Normal Conditions,17,8.125942,10.246488,0.0,0,Baseline
+Normal Conditions,18,8.485315,10.626053,0.0,0,Baseline
+Normal Conditions,19,8.833908,10.9908495,0.0,0,Baseline
+Normal Conditions,20,9.172043,11.341673,0.0,0,Baseline
+Normal Conditions,21,9.500033,11.6792555,0.0,0,Baseline
+Normal Conditions,22,9.818184,12.004277,0.0,0,Baseline
+Normal Conditions,23,10.12679,12.3173685,0.0,0,Baseline
+Normal Conditions,24,10.426138,12.61912,0.0,0,Baseline
+Normal Conditions,25,10.716506,12.91008,0.0,0,Baseline
+Normal Conditions,26,10.998162,13.211393,0.0,0,Baseline
+Normal Conditions,27,11.27137,13.517901,0.0,0,Baseline
+Normal Conditions,28,11.536381,13.814185,0.0,0,Baseline
+Normal Conditions,29,11.793441,14.100572,0.0,0,Baseline
+Normal Conditions,30,12.042789,14.3773775,0.0,0,Baseline
+Normal Conditions,31,12.2846575,14.644915,0.0,0,Baseline
+Normal Conditions,32,12.51927,14.903486,0.0,0,Baseline
+Normal Conditions,33,12.746843,15.153389,0.0,0,Baseline
+Normal Conditions,34,12.96759,15.394911,0.0,0,Baseline
+Normal Conditions,35,13.181714,15.628335,0.0,0,Baseline
+Normal Conditions,36,13.389415,15.853934,0.0,0,Baseline
+Normal Conditions,37,13.590884,16.071978,0.0,0,Baseline
+Normal Conditions,38,13.786309,16.28272,0.0,0,Baseline
+Normal Conditions,39,13.975872,16.48642,0.0,0,Baseline
+Normal Conditions,40,14.159747,16.683317,0.0,0,Baseline
+Normal Conditions,41,14.338107,16.87365,0.0,0,Baseline
+Normal Conditions,42,14.511115,17.05765,0.0,0,Baseline
+Normal Conditions,43,14.678934,17.235537,0.0,0,Baseline
+Normal Conditions,44,14.841718,17.407526,0.0,0,Baseline
+Normal Conditions,45,14.999618,17.57383,0.0,0,Baseline
+Normal Conditions,46,15.1527815,17.734644,0.0,0,Baseline
+Normal Conditions,47,15.30135,17.890165,0.0,0,Baseline
+Normal Conditions,48,15.445461,18.040583,0.0,0,Baseline
+Normal Conditions,49,15.585249,18.186073,0.0,0,Baseline
+Normal Conditions,50,15.720843,18.326815,0.0,0,Baseline
+Normal Conditions,51,15.85237,18.462975,0.0,0,Baseline
+Normal Conditions,52,15.979951,18.594713,0.0,0,Baseline
+Normal Conditions,53,16.103704,18.722187,0.0,0,Baseline
+Normal Conditions,54,16.223745,18.845549,0.0,0,Baseline
+Normal Conditions,55,16.340183,18.96494,0.0,0,Baseline
+Normal Conditions,56,16.45313,19.0805,0.0,0,Baseline
+Normal Conditions,57,16.562689,19.192366,0.0,0,Baseline
+Normal Conditions,58,16.668959,19.300663,0.0,0,Baseline
+Normal Conditions,59,16.772043,19.405518,0.0,0,Baseline
+Normal Conditions,60,16.872032,19.50705,0.0,0,Baseline
+Normal Conditions,61,16.969025,19.605371,0.0,0,Baseline
+Normal Conditions,62,17.063105,19.700596,0.0,0,Baseline
+Normal Conditions,63,17.154364,19.792828,0.0,0,Baseline
+Normal Conditions,64,17.242884,19.88217,0.0,0,Baseline
+Normal Conditions,65,17.32875,19.968721,0.0,0,Baseline
+Normal Conditions,66,17.412039,20.052576,0.0,0,Baseline
+Normal Conditions,67,17.49283,20.133823,0.0,0,Baseline
+Normal Conditions,68,17.571198,20.212553,0.0,0,Baseline
+Normal Conditions,69,17.647213,20.28885,0.0,0,Baseline
+Normal Conditions,70,17.720947,20.362793,0.0,0,Baseline
+Normal Conditions,71,17.79247,20.434464,0.0,0,Baseline
+Normal Conditions,72,17.861849,20.503933,0.0,0,Baseline
+Normal Conditions,73,17.929146,20.571274,0.0,0,Baseline
+Normal Conditions,74,17.994423,20.636559,0.0,0,Baseline
+Normal Conditions,75,18.057743,20.699852,0.0,0,Baseline
+Normal Conditions,76,18.119162,20.76122,0.0,0,Baseline
+Normal Conditions,77,18.17874,20.820724,0.0,0,Baseline
+Normal Conditions,78,18.236528,20.878426,0.0,0,Baseline
+Normal Conditions,79,18.292583,20.93438,0.0,0,Baseline
+Normal Conditions,80,18.346958,20.988644,0.0,0,Baseline
+Normal Conditions,81,18.399702,21.041271,0.0,0,Baseline
+Normal Conditions,82,18.450863,21.092314,0.0,0,Baseline
+Normal Conditions,83,18.500488,21.14182,0.0,0,Baseline
+Normal Conditions,84,18.548626,21.189842,0.0,0,Baseline
+Normal Conditions,85,18.595318,21.236423,0.0,0,Baseline
+Normal Conditions,86,18.640612,21.281609,0.0,0,Baseline
+Normal Conditions,87,18.684544,21.325441,0.0,0,Baseline
+Normal Conditions,88,18.72716,21.367966,0.0,0,Baseline
+Normal Conditions,89,18.768497,21.409218,0.0,0,Baseline
+Normal Conditions,90,18.808594,21.44924,0.0,0,Baseline
+Normal Conditions,91,18.847488,21.48807,0.0,0,Baseline
+Normal Conditions,92,18.885216,21.525742,0.0,0,Baseline
+Normal Conditions,93,18.92181,21.562292,0.0,0,Baseline
+Normal Conditions,94,18.957308,21.597755,0.0,0,Baseline
+Normal Conditions,95,18.991741,21.632164,0.0,0,Baseline
+Normal Conditions,96,19.02514,21.665548,0.0,0,Baseline
+Normal Conditions,97,19.057537,21.697943,0.0,0,Baseline
+Normal Conditions,98,19.088964,21.729374,0.0,0,Baseline
+Normal Conditions,99,19.119446,21.759872,0.0,0,Baseline
+Normal Conditions,100,19.149015,21.789465,0.0,0,Baseline
+Normal Conditions,1,0.60315186,0.95653415,0.0,0,Intervention
+Normal Conditions,2,1.188209,1.8324614,0.0,0,Intervention
+Normal Conditions,3,1.7557147,2.6420574,0.0,0,Intervention
+Normal Conditions,4,2.306195,3.395902,0.0,0,Intervention
+Normal Conditions,5,2.840161,4.1019807,0.0,0,Intervention
+Normal Conditions,6,3.358108,4.76644,0.0,0,Intervention
+Normal Conditions,7,3.8605165,5.3941007,0.0,0,Intervention
+Normal Conditions,8,4.3478527,5.98882,0.0,0,Intervention
+Normal Conditions,9,4.820569,6.5537415,0.0,0,Intervention
+Normal Conditions,10,5.2791038,7.0914726,0.0,0,Intervention
+Normal Conditions,11,5.63341,7.4607334,0.15,1,Intervention
+Normal Conditions,12,5.9770865,7.8189793,0.15,1,Intervention
+Normal Conditions,13,6.310453,8.165705,0.15,1,Intervention
+Normal Conditions,14,6.6338186,8.50076,0.15,1,Intervention
+Normal Conditions,15,6.947483,8.824226,0.15,1,Intervention
+Normal Conditions,16,7.2517376,9.136326,0.15,1,Intervention
+Normal Conditions,17,7.5468645,9.437372,0.15,1,Intervention
+Normal Conditions,18,7.8331375,9.72773,0.15,1,Intervention
+Normal Conditions,19,8.110823,10.007789,0.15,1,Intervention
+Normal Conditions,20,8.380177,10.277952,0.15,1,Intervention
+Normal Conditions,21,8.641451,10.538624,0.15,1,Intervention
+Normal Conditions,22,8.894886,10.790199,0.15,1,Intervention
+Normal Conditions,23,9.140718,11.033067,0.15,1,Intervention
+Normal Conditions,24,9.379176,11.276005,0.15,1,Intervention
+Normal Conditions,25,9.61048,11.535126,0.15,1,Intervention
+Normal Conditions,26,9.834845,11.785632,0.15,1,Intervention
+Normal Conditions,27,10.052479,12.027782,0.15,1,Intervention
+Normal Conditions,28,10.17311,12.140725,0.3,2,Intervention
+Normal Conditions,29,10.290123,12.252403,0.3,2,Intervention
+Normal Conditions,30,10.4036255,12.362127,0.3,2,Intervention
+Normal Conditions,31,10.513723,12.469465,0.3,2,Intervention
+Normal Conditions,32,10.620518,12.57415,0.3,2,Intervention
+Normal Conditions,33,10.724109,12.676021,0.3,2,Intervention
+Normal Conditions,34,10.824592,12.774987,0.3,2,Intervention
+Normal Conditions,35,10.92206,12.87101,0.3,2,Intervention
+Normal Conditions,36,11.016604,12.964085,0.3,2,Intervention
+Normal Conditions,37,11.108313,13.054231,0.3,2,Intervention
+Normal Conditions,38,11.197269,13.141491,0.3,2,Intervention
+Normal Conditions,39,11.283558,13.22592,0.3,2,Intervention
+Normal Conditions,40,11.367257,13.307584,0.3,2,Intervention
+Normal Conditions,41,11.448446,13.386559,0.3,2,Intervention
+Normal Conditions,42,11.527199,13.462925,0.3,2,Intervention
+Normal Conditions,43,11.603589,13.536767,0.3,2,Intervention
+Normal Conditions,44,11.677688,13.6081705,0.3,2,Intervention
+Normal Conditions,45,11.749563,13.677225,0.3,2,Intervention
+Normal Conditions,46,11.819283,13.744017,0.3,2,Intervention
+Normal Conditions,47,11.88691,13.808632,0.3,2,Intervention
+Normal Conditions,48,11.95251,13.871154,0.3,2,Intervention
+Normal Conditions,49,12.016141,13.931666,0.3,2,Intervention
+Normal Conditions,50,12.077863,13.990247,0.3,2,Intervention
+Normal Conditions,51,12.137733,14.046973,0.3,2,Intervention
+Normal Conditions,52,12.195807,14.101916,0.3,2,Intervention
+Normal Conditions,53,12.252139,14.1551485,0.3,2,Intervention
+Normal Conditions,54,12.306782,14.206734,0.3,2,Intervention
+Normal Conditions,55,12.359784,14.256737,0.3,2,Intervention
+Normal Conditions,56,12.411197,14.305218,0.3,2,Intervention
+Normal Conditions,57,12.461067,14.352234,0.3,2,Intervention
+Normal Conditions,58,12.509441,14.397839,0.3,2,Intervention
+Normal Conditions,59,12.556365,14.442083,0.3,2,Intervention
+Normal Conditions,60,12.60188,14.485019,0.3,2,Intervention
+Normal Conditions,61,12.646029,14.526689,0.3,2,Intervention
+Normal Conditions,62,12.688855,14.567139,0.3,2,Intervention
+Normal Conditions,63,12.730396,14.606409,0.3,2,Intervention
+Normal Conditions,64,12.77069,14.644541,0.3,2,Intervention
+Normal Conditions,65,12.809776,14.681572,0.3,2,Intervention
+Normal Conditions,66,12.847689,14.717537,0.3,2,Intervention
+Normal Conditions,67,12.884464,14.752471,0.3,2,Intervention
+Normal Conditions,68,12.920136,14.7864065,0.3,2,Intervention
+Normal Conditions,69,12.954739,14.819375,0.3,2,Intervention
+Normal Conditions,70,12.988303,14.851406,0.3,2,Intervention
+Normal Conditions,71,13.020861,14.882528,0.3,2,Intervention
+Normal Conditions,72,13.052441,14.912768,0.3,2,Intervention
+Normal Conditions,73,13.083074,14.942154,0.3,2,Intervention
+Normal Conditions,74,13.112788,14.970708,0.3,2,Intervention
+Normal Conditions,75,13.14161,14.998457,0.3,2,Intervention
+Normal Conditions,76,13.169568,15.025423,0.3,2,Intervention
+Normal Conditions,77,13.196688,15.051629,0.3,2,Intervention
+Normal Conditions,78,13.222994,15.077096,0.3,2,Intervention
+Normal Conditions,79,13.248509,15.101845,0.3,2,Intervention
+Normal Conditions,80,13.273261,15.125896,0.3,2,Intervention
+Normal Conditions,81,13.297269,15.14927,0.3,2,Intervention
+Normal Conditions,82,13.320558,15.171984,0.3,2,Intervention
+Normal Conditions,83,13.343147,15.194056,0.3,2,Intervention
+Normal Conditions,84,13.365059,15.215505,0.3,2,Intervention
+Normal Conditions,85,13.386313,15.236346,0.3,2,Intervention
+Normal Conditions,86,13.40693,15.256598,0.3,2,Intervention
+Normal Conditions,87,13.4269285,15.276277,0.3,2,Intervention
+Normal Conditions,88,13.446327,15.295396,0.3,2,Intervention
+Normal Conditions,89,13.465143,15.3139715,0.3,2,Intervention
+Normal Conditions,90,13.483396,15.33202,0.3,2,Intervention
+Normal Conditions,91,13.5011,15.349553,0.3,2,Intervention
+Normal Conditions,92,13.518273,15.366587,0.3,2,Intervention
+Normal Conditions,93,13.534931,15.383133,0.3,2,Intervention
+Normal Conditions,94,13.551089,15.399205,0.3,2,Intervention
+Normal Conditions,95,13.566763,15.414817,0.3,2,Intervention
+Normal Conditions,96,13.581966,15.42998,0.3,2,Intervention
+Normal Conditions,97,13.596714,15.444707,0.3,2,Intervention
+Normal Conditions,98,13.611019,15.45901,0.3,2,Intervention
+Normal Conditions,99,13.624894,15.472899,0.3,2,Intervention
+Normal Conditions,100,13.638354,15.486388,0.3,2,Intervention
+Heavy Traffic,1,0.9690357,1.5305179,0.0,0,Baseline
+Heavy Traffic,2,1.9090003,2.9398613,0.0,0,Baseline
+Heavy Traffic,3,2.820766,4.2485485,0.0,0,Baseline
+Heavy Traffic,4,3.7051787,5.4717083,0.0,0,Baseline
+Heavy Traffic,5,4.563059,6.620751,0.0,0,Baseline
+Heavy Traffic,6,5.395203,7.704479,0.0,0,Baseline
+Heavy Traffic,7,6.2023826,8.729848,0.0,0,Baseline
+Heavy Traffic,8,6.985347,9.702472,0.0,0,Baseline
+Heavy Traffic,9,7.744822,10.6269865,0.0,0,Baseline
+Heavy Traffic,10,8.481513,11.507289,0.0,0,Baseline
+Heavy Traffic,11,9.196103,12.346715,0.0,0,Baseline
+Heavy Traffic,12,9.889256,13.148164,0.0,0,Baseline
+Heavy Traffic,13,10.561614,13.914191,0.0,0,Baseline
+Heavy Traffic,14,11.213801,14.647072,0.0,0,Baseline
+Heavy Traffic,15,11.846423,15.34885,0.0,0,Baseline
+Heavy Traffic,16,12.460066,16.021383,0.0,0,Baseline
+Heavy Traffic,17,13.0553,16.666363,0.0,0,Baseline
+Heavy Traffic,18,13.632676,17.309109,0.0,0,Baseline
+Heavy Traffic,19,14.192732,17.96886,0.0,0,Baseline
+Heavy Traffic,20,14.735986,18.606228,0.0,0,Baseline
+Heavy Traffic,21,15.262941,19.221935,0.0,0,Baseline
+Heavy Traffic,22,15.774089,19.816683,0.0,0,Baseline
+Heavy Traffic,23,16.269901,20.391142,0.0,0,Baseline
+Heavy Traffic,24,16.750841,20.94596,0.0,0,Baseline
+Heavy Traffic,25,17.217352,21.481768,0.0,0,Baseline
+Heavy Traffic,26,17.669867,21.999184,0.0,0,Baseline
+Heavy Traffic,27,18.108807,22.498804,0.0,0,Baseline
+Heavy Traffic,28,18.534578,22.981218,0.0,0,Baseline
+Heavy Traffic,29,18.947577,23.447,0.0,0,Baseline
+Heavy Traffic,30,19.348185,23.896711,0.0,0,Baseline
+Heavy Traffic,31,19.736774,24.330896,0.0,0,Baseline
+Heavy Traffic,32,20.113707,24.750092,0.0,0,Baseline
+Heavy Traffic,33,20.479332,25.15482,0.0,0,Baseline
+Heavy Traffic,34,20.833986,25.54559,0.0,0,Baseline
+Heavy Traffic,35,21.178003,25.922892,0.0,0,Baseline
+Heavy Traffic,36,21.511698,26.28721,0.0,0,Baseline
+Heavy Traffic,37,21.835382,26.639011,0.0,0,Baseline
+Heavy Traffic,38,22.149357,26.97875,0.0,0,Baseline
+Heavy Traffic,39,22.453913,27.306862,0.0,0,Baseline
+Heavy Traffic,40,22.74933,27.623775,0.0,0,Baseline
+Heavy Traffic,41,23.035887,27.9299,0.0,0,Baseline
+Heavy Traffic,42,23.313847,28.225632,0.0,0,Baseline
+Heavy Traffic,43,23.583466,28.511356,0.0,0,Baseline
+Heavy Traffic,44,23.844997,28.787445,0.0,0,Baseline
+Heavy Traffic,45,24.098684,29.054253,0.0,0,Baseline
+Heavy Traffic,46,24.344759,29.312122,0.0,0,Baseline
+Heavy Traffic,47,24.583452,29.561388,0.0,0,Baseline
+Heavy Traffic,48,24.814983,29.802366,0.0,0,Baseline
+Heavy Traffic,49,25.03957,30.035366,0.0,0,Baseline
+Heavy Traffic,50,25.257418,30.260677,0.0,0,Baseline
+Heavy Traffic,51,25.46873,30.478588,0.0,0,Baseline
+Heavy Traffic,52,25.673706,30.689367,0.0,0,Baseline
+Heavy Traffic,53,25.87253,30.893278,0.0,0,Baseline
+Heavy Traffic,54,26.06539,31.09057,0.0,0,Baseline
+Heavy Traffic,55,26.252464,31.281485,0.0,0,Baseline
+Heavy Traffic,56,26.433926,31.466251,0.0,0,Baseline
+Heavy Traffic,57,26.609943,31.645094,0.0,0,Baseline
+Heavy Traffic,58,26.780682,31.818224,0.0,0,Baseline
+Heavy Traffic,59,26.946297,31.985846,0.0,0,Baseline
+Heavy Traffic,60,27.106943,32.148155,0.0,0,Baseline
+Heavy Traffic,61,27.26277,32.30534,0.0,0,Baseline
+Heavy Traffic,62,27.413923,32.45758,0.0,0,Baseline
+Heavy Traffic,63,27.560541,32.60505,0.0,0,Baseline
+Heavy Traffic,64,27.70276,32.747913,0.0,0,Baseline
+Heavy Traffic,65,27.840714,32.88633,0.0,0,Baseline
+Heavy Traffic,66,27.974527,33.02045,0.0,0,Baseline
+Heavy Traffic,67,28.104328,33.150425,0.0,0,Baseline
+Heavy Traffic,68,28.230232,33.276394,0.0,0,Baseline
+Heavy Traffic,69,28.352362,33.398495,0.0,0,Baseline
+Heavy Traffic,70,28.470827,33.51685,0.0,0,Baseline
+Heavy Traffic,71,28.585737,33.631588,0.0,0,Baseline
+Heavy Traffic,72,28.6972,33.742832,0.0,0,Baseline
+Heavy Traffic,73,28.80532,33.850693,0.0,0,Baseline
+Heavy Traffic,74,28.910196,33.955284,0.0,0,Baseline
+Heavy Traffic,75,29.011927,34.05671,0.0,0,Baseline
+Heavy Traffic,76,29.110605,34.155075,0.0,0,Baseline
+Heavy Traffic,77,29.206322,34.250477,0.0,0,Baseline
+Heavy Traffic,78,29.299168,34.343006,0.0,0,Baseline
+Heavy Traffic,79,29.389229,34.432762,0.0,0,Baseline
+Heavy Traffic,80,29.476587,34.51983,0.0,0,Baseline
+Heavy Traffic,81,29.561325,34.60429,0.0,0,Baseline
+Heavy Traffic,82,29.643522,34.686226,0.0,0,Baseline
+Heavy Traffic,83,29.723251,34.76572,0.0,0,Baseline
+Heavy Traffic,84,29.80059,34.842846,0.0,0,Baseline
+Heavy Traffic,85,29.875608,34.917675,0.0,0,Baseline
+Heavy Traffic,86,29.948376,34.990284,0.0,0,Baseline
+Heavy Traffic,87,30.018959,35.06073,0.0,0,Baseline
+Heavy Traffic,88,30.087427,35.12909,0.0,0,Baseline
+Heavy Traffic,89,30.15384,35.195423,0.0,0,Baseline
+Heavy Traffic,90,30.21826,35.259792,0.0,0,Baseline
+Heavy Traffic,91,30.280748,35.32225,0.0,0,Baseline
+Heavy Traffic,92,30.34136,35.382866,0.0,0,Baseline
+Heavy Traffic,93,30.400156,35.441685,0.0,0,Baseline
+Heavy Traffic,94,30.457188,35.498764,0.0,0,Baseline
+Heavy Traffic,95,30.512506,35.554157,0.0,0,Baseline
+Heavy Traffic,96,30.566168,35.60791,0.0,0,Baseline
+Heavy Traffic,97,30.618217,35.660076,0.0,0,Baseline
+Heavy Traffic,98,30.668707,35.710705,0.0,0,Baseline
+Heavy Traffic,99,30.717682,35.75983,0.0,0,Baseline
+Heavy Traffic,100,30.765186,35.80751,0.0,0,Baseline
+Heavy Traffic,1,0.9690357,1.5305179,0.0,0,Intervention
+Heavy Traffic,2,1.9090003,2.9398613,0.0,0,Intervention
+Heavy Traffic,3,2.820766,4.2485485,0.0,0,Intervention
+Heavy Traffic,4,3.7051787,5.4717083,0.0,0,Intervention
+Heavy Traffic,5,4.563059,6.620751,0.0,0,Intervention
+Heavy Traffic,6,5.395203,7.704479,0.0,0,Intervention
+Heavy Traffic,7,6.0570273,8.50027,0.15,1,Intervention
+Heavy Traffic,8,6.6989965,9.261493,0.15,1,Intervention
+Heavy Traffic,9,7.3217072,9.989704,0.15,1,Intervention
+Heavy Traffic,10,7.9257364,10.686532,0.15,1,Intervention
+Heavy Traffic,11,8.511644,11.353602,0.15,1,Intervention
+Heavy Traffic,12,9.079975,11.992493,0.15,1,Intervention
+Heavy Traffic,13,9.631256,12.604714,0.15,1,Intervention
+Heavy Traffic,14,10.165999,13.191701,0.15,1,Intervention
+Heavy Traffic,15,10.539344,13.525225,0.3,2,Intervention
+Heavy Traffic,16,10.901489,13.85431,0.3,2,Intervention
+Heavy Traffic,17,11.252769,14.24208,0.3,2,Intervention
+Heavy Traffic,18,11.593511,14.622625,0.3,2,Intervention
+Heavy Traffic,19,11.92403,14.992729,0.3,2,Intervention
+Heavy Traffic,20,12.244635,15.352187,0.3,2,Intervention
+Heavy Traffic,21,12.555621,15.700867,0.3,2,Intervention
+Heavy Traffic,22,12.857277,16.038715,0.3,2,Intervention
+Heavy Traffic,23,13.149883,16.365763,0.3,2,Intervention
+Heavy Traffic,24,13.433712,16.682108,0.3,2,Intervention
+Heavy Traffic,25,13.709025,16.987904,0.3,2,Intervention
+Heavy Traffic,26,13.97608,17.283358,0.3,2,Intervention
+Heavy Traffic,27,14.235123,17.56871,0.3,2,Intervention
+Heavy Traffic,28,14.486394,17.844227,0.3,2,Intervention
+Heavy Traffic,29,14.730127,18.110199,0.3,2,Intervention
+Heavy Traffic,30,14.966548,18.36692,0.3,2,Intervention
+Heavy Traffic,31,15.195877,18.614702,0.3,2,Intervention
+Heavy Traffic,32,15.27297,18.648344,0.45,3,Intervention
+Heavy Traffic,33,15.347751,18.684183,0.45,3,Intervention
+Heavy Traffic,34,15.420288,18.721888,0.45,3,Intervention
+Heavy Traffic,35,15.490648,18.76096,0.45,3,Intervention
+Heavy Traffic,36,15.558899,18.800875,0.45,3,Intervention
+Heavy Traffic,37,15.625101,18.841156,0.45,3,Intervention
+Heavy Traffic,38,15.689318,18.881405,0.45,3,Intervention
+Heavy Traffic,39,15.751608,18.921303,0.45,3,Intervention
+Heavy Traffic,40,15.81203,18.960611,0.45,3,Intervention
+Heavy Traffic,41,15.870638,18.999159,0.45,3,Intervention
+Heavy Traffic,42,15.927488,19.03683,0.45,3,Intervention
+Heavy Traffic,43,15.982634,19.073563,0.45,3,Intervention
+Heavy Traffic,44,16.036125,19.10932,0.45,3,Intervention
+Heavy Traffic,45,16.08801,19.144098,0.45,3,Intervention
+Heavy Traffic,46,16.13834,19.177912,0.45,3,Intervention
+Heavy Traffic,47,16.187159,19.210785,0.45,3,Intervention
+Heavy Traffic,48,16.234514,19.242754,0.45,3,Intervention
+Heavy Traffic,49,16.280449,19.27386,0.45,3,Intervention
+Heavy Traffic,50,16.325005,19.304152,0.45,3,Intervention
+Heavy Traffic,51,16.368223,19.333664,0.45,3,Intervention
+Heavy Traffic,52,16.410147,19.362448,0.45,3,Intervention
+Heavy Traffic,53,16.450811,19.39054,0.45,3,Intervention
+Heavy Traffic,54,16.490257,19.417978,0.45,3,Intervention
+Heavy Traffic,55,16.528519,19.444801,0.45,3,Intervention
+Heavy Traffic,56,16.565634,19.47104,0.45,3,Intervention
+Heavy Traffic,57,16.601633,19.496725,0.45,3,Intervention
+Heavy Traffic,58,16.636555,19.521881,0.45,3,Intervention
+Heavy Traffic,59,16.670427,19.546534,0.45,3,Intervention
+Heavy Traffic,60,16.703283,19.570702,0.45,3,Intervention
+Heavy Traffic,61,16.735155,19.594402,0.45,3,Intervention
+Heavy Traffic,62,16.76607,19.617653,0.45,3,Intervention
+Heavy Traffic,63,16.796059,19.640467,0.45,3,Intervention
+Heavy Traffic,64,16.825146,19.662853,0.45,3,Intervention
+Heavy Traffic,65,16.853361,19.684824,0.45,3,Intervention
+Heavy Traffic,66,16.88073,19.706388,0.45,3,Intervention
+Heavy Traffic,67,16.907278,19.727552,0.45,3,Intervention
+Heavy Traffic,68,16.93303,19.748322,0.45,3,Intervention
+Heavy Traffic,69,16.958008,19.7687,0.45,3,Intervention
+Heavy Traffic,70,16.982237,19.788696,0.45,3,Intervention
+Heavy Traffic,71,17.00574,19.80831,0.45,3,Intervention
+Heavy Traffic,72,17.028538,19.827547,0.45,3,Intervention
+Heavy Traffic,73,17.05065,19.846409,0.45,3,Intervention
+Heavy Traffic,74,17.0721,19.864899,0.45,3,Intervention
+Heavy Traffic,75,17.092907,19.883018,0.45,3,Intervention
+Heavy Traffic,76,17.113089,19.900772,0.45,3,Intervention
+Heavy Traffic,77,17.132666,19.918161,0.45,3,Intervention
+Heavy Traffic,78,17.151655,19.935186,0.45,3,Intervention
+Heavy Traffic,79,17.170076,19.951853,0.45,3,Intervention
+Heavy Traffic,80,17.187943,19.968163,0.45,3,Intervention
+Heavy Traffic,81,17.205275,19.984116,0.45,3,Intervention
+Heavy Traffic,82,17.222086,19.999718,0.45,3,Intervention
+Heavy Traffic,83,17.238394,20.014969,0.45,3,Intervention
+Heavy Traffic,84,17.254211,20.029875,0.45,3,Intervention
+Heavy Traffic,85,17.269554,20.044437,0.45,3,Intervention
+Heavy Traffic,86,17.284437,20.05866,0.45,3,Intervention
+Heavy Traffic,87,17.298874,20.072546,0.45,3,Intervention
+Heavy Traffic,88,17.312878,20.0861,0.45,3,Intervention
+Heavy Traffic,89,17.32646,20.099325,0.45,3,Intervention
+Heavy Traffic,90,17.339636,20.112226,0.45,3,Intervention
+Heavy Traffic,91,17.352417,20.124805,0.45,3,Intervention
+Heavy Traffic,92,17.364815,20.13707,0.45,3,Intervention
+Heavy Traffic,93,17.376839,20.149023,0.45,3,Intervention
+Heavy Traffic,94,17.388504,20.16067,0.45,3,Intervention
+Heavy Traffic,95,17.399818,20.172012,0.45,3,Intervention
+Heavy Traffic,96,17.410793,20.18306,0.45,3,Intervention
+Heavy Traffic,97,17.421438,20.193815,0.45,3,Intervention
+Heavy Traffic,98,17.431765,20.204283,0.45,3,Intervention
+Heavy Traffic,99,17.441782,20.214468,0.45,3,Intervention
+Heavy Traffic,100,17.451498,20.224379,0.45,3,Intervention
+High Industrial Emissions,1,0.71978945,1.1453032,0.0,0,Baseline
+High Industrial Emissions,2,1.4179852,2.1854782,0.0,0,Baseline
+High Industrial Emissions,3,2.095235,3.1413333,0.0,0,Baseline
+High Industrial Emissions,4,2.7521675,4.028272,0.0,0,Baseline
+High Industrial Emissions,5,3.389392,4.8578033,0.0,0,Baseline
+High Industrial Emissions,6,4.0074997,5.6386123,0.0,0,Baseline
+High Industrial Emissions,7,4.607064,6.377328,0.0,0,Baseline
+High Industrial Emissions,8,5.1886415,7.0790753,0.0,0,Baseline
+High Industrial Emissions,9,5.752772,7.747871,0.0,0,Baseline
+High Industrial Emissions,10,6.299978,8.386909,0.0,0,Baseline
+High Industrial Emissions,11,6.830768,8.99877,0.0,0,Baseline
+High Industrial Emissions,12,7.3456345,9.585574,0.0,0,Baseline
+High Industrial Emissions,13,7.845055,10.149092,0.0,0,Baseline
+High Industrial Emissions,14,8.329493,10.6908245,0.0,0,Baseline
+High Industrial Emissions,15,8.799397,11.212067,0.0,0,Baseline
+High Industrial Emissions,16,9.255205,11.713953,0.0,0,Baseline
+High Industrial Emissions,17,9.697338,12.197487,0.0,0,Baseline
+High Industrial Emissions,18,10.126207,12.663569,0.0,0,Baseline
+High Industrial Emissions,19,10.542211,13.11302,0.0,0,Baseline
+High Industrial Emissions,20,10.945734,13.546587,0.0,0,Baseline
+High Industrial Emissions,21,11.337152,13.964961,0.0,0,Baseline
+High Industrial Emissions,22,11.716826,14.368787,0.0,0,Baseline
+High Industrial Emissions,23,12.085111,14.758662,0.0,0,Baseline
+High Industrial Emissions,24,12.442347,15.135153,0.0,0,Baseline
+High Industrial Emissions,25,12.788866,15.49879,0.0,0,Baseline
+High Industrial Emissions,26,13.1249895,15.850075,0.0,0,Baseline
+High Industrial Emissions,27,13.451029,16.189486,0.0,0,Baseline
+High Industrial Emissions,28,13.767287,16.529037,0.0,0,Baseline
+High Industrial Emissions,29,14.074059,16.860693,0.0,0,Baseline
+High Industrial Emissions,30,14.371626,17.18134,0.0,0,Baseline
+High Industrial Emissions,31,14.660267,17.491352,0.0,0,Baseline
+High Industrial Emissions,32,14.9402485,17.7911,0.0,0,Baseline
+High Industrial Emissions,33,15.21183,18.080933,0.0,0,Baseline
+High Industrial Emissions,34,15.475265,18.361193,0.0,0,Baseline
+High Industrial Emissions,35,15.730796,18.632208,0.0,0,Baseline
+High Industrial Emissions,36,15.978662,18.894299,0.0,0,Baseline
+High Industrial Emissions,37,16.219091,19.147772,0.0,0,Baseline
+High Industrial Emissions,38,16.452309,19.392925,0.0,0,Baseline
+High Industrial Emissions,39,16.678528,19.630043,0.0,0,Baseline
+High Industrial Emissions,40,16.897963,19.859406,0.0,0,Baseline
+High Industrial Emissions,41,17.110813,20.081282,0.0,0,Baseline
+High Industrial Emissions,42,17.317278,20.295927,0.0,0,Baseline
+High Industrial Emissions,43,17.51755,20.503595,0.0,0,Baseline
+High Industrial Emissions,44,17.711811,20.704525,0.0,0,Baseline
+High Industrial Emissions,45,17.900248,20.89895,0.0,0,Baseline
+High Industrial Emissions,46,18.083029,21.087097,0.0,0,Baseline
+High Industrial Emissions,47,18.260326,21.26918,0.0,0,Baseline
+High Industrial Emissions,48,18.432306,21.445412,0.0,0,Baseline
+High Industrial Emissions,49,18.599127,21.615993,0.0,0,Baseline
+High Industrial Emissions,50,18.760942,21.781118,0.0,0,Baseline
+High Industrial Emissions,51,18.917904,21.940973,0.0,0,Baseline
+High Industrial Emissions,52,19.070156,22.095743,0.0,0,Baseline
+High Industrial Emissions,53,19.21784,22.245602,0.0,0,Baseline
+High Industrial Emissions,54,19.361095,22.390715,0.0,0,Baseline
+High Industrial Emissions,55,19.500051,22.531246,0.0,0,Baseline
+High Industrial Emissions,56,19.63484,22.66735,0.0,0,Baseline
+High Industrial Emissions,57,19.765583,22.79918,0.0,0,Baseline
+High Industrial Emissions,58,19.892406,22.926878,0.0,0,Baseline
+High Industrial Emissions,59,20.015423,23.050587,0.0,0,Baseline
+High Industrial Emissions,60,20.13475,23.170439,0.0,0,Baseline
+High Industrial Emissions,61,20.250496,23.286562,0.0,0,Baseline
+High Industrial Emissions,62,20.362772,23.399084,0.0,0,Baseline
+High Industrial Emissions,63,20.471678,23.508125,0.0,0,Baseline
+High Industrial Emissions,64,20.577316,23.613798,0.0,0,Baseline
+High Industrial Emissions,65,20.679787,23.716217,0.0,0,Baseline
+High Industrial Emissions,66,20.779182,23.815487,0.0,0,Baseline
+High Industrial Emissions,67,20.875597,23.911713,0.0,0,Baseline
+High Industrial Emissions,68,20.969118,24.004995,0.0,0,Baseline
+High Industrial Emissions,69,21.059834,24.095428,0.0,0,Baseline
+High Industrial Emissions,70,21.14783,24.183105,0.0,0,Baseline
+High Industrial Emissions,71,21.233183,24.268116,0.0,0,Baseline
+High Industrial Emissions,72,21.315977,24.350544,0.0,0,Baseline
+High Industrial Emissions,73,21.396286,24.430473,0.0,0,Baseline
+High Industrial Emissions,74,21.474188,24.507986,0.0,0,Baseline
+High Industrial Emissions,75,21.549751,24.583157,0.0,0,Baseline
+High Industrial Emissions,76,21.623049,24.65606,0.0,0,Baseline
+High Industrial Emissions,77,21.694147,24.726767,0.0,0,Baseline
+High Industrial Emissions,78,21.763111,24.795345,0.0,0,Baseline
+High Industrial Emissions,79,21.830008,24.861866,0.0,0,Baseline
+High Industrial Emissions,80,21.894897,24.926392,0.0,0,Baseline
+High Industrial Emissions,81,21.95784,24.988981,0.0,0,Baseline
+High Industrial Emissions,82,22.018894,25.0497,0.0,0,Baseline
+High Industrial Emissions,83,22.078115,25.1086,0.0,0,Baseline
+High Industrial Emissions,84,22.135563,25.165743,0.0,0,Baseline
+High Industrial Emissions,85,22.191284,25.22118,0.0,0,Baseline
+High Industrial Emissions,86,22.245337,25.274963,0.0,0,Baseline
+High Industrial Emissions,87,22.297766,25.327143,0.0,0,Baseline
+High Industrial Emissions,88,22.348621,25.377768,0.0,0,Baseline
+High Industrial Emissions,89,22.397953,25.426888,0.0,0,Baseline
+High Industrial Emissions,90,22.445803,25.474545,0.0,0,Baseline
+High Industrial Emissions,91,22.492218,25.520784,0.0,0,Baseline
+High Industrial Emissions,92,22.537241,25.565649,0.0,0,Baseline
+High Industrial Emissions,93,22.580914,25.609182,0.0,0,Baseline
+High Industrial Emissions,94,22.623276,25.65142,0.0,0,Baseline
+High Industrial Emissions,95,22.664368,25.692406,0.0,0,Baseline
+High Industrial Emissions,96,22.704226,25.732174,0.0,0,Baseline
+High Industrial Emissions,97,22.742887,25.770761,0.0,0,Baseline
+High Industrial Emissions,98,22.78039,25.808203,0.0,0,Baseline
+High Industrial Emissions,99,22.816769,25.844532,0.0,0,Baseline
+High Industrial Emissions,100,22.852055,25.879784,0.0,0,Baseline
+High Industrial Emissions,1,0.71978945,1.1453032,0.0,0,Intervention
+High Industrial Emissions,2,1.4179852,2.1854782,0.0,0,Intervention
+High Industrial Emissions,3,2.095235,3.1413333,0.0,0,Intervention
+High Industrial Emissions,4,2.7521675,4.028272,0.0,0,Intervention
+High Industrial Emissions,5,3.389392,4.8578033,0.0,0,Intervention
+High Industrial Emissions,6,4.0074997,5.6386123,0.0,0,Intervention
+High Industrial Emissions,7,4.607064,6.377328,0.0,0,Intervention
+High Industrial Emissions,8,5.1886415,7.0790753,0.0,0,Intervention
+High Industrial Emissions,9,5.644803,7.5760756,0.15,1,Intervention
+High Industrial Emissions,10,6.0872803,8.059087,0.15,1,Intervention
+High Industrial Emissions,11,6.516483,8.52757,0.15,1,Intervention
+High Industrial Emissions,12,6.9328094,8.981333,0.15,1,Intervention
+High Industrial Emissions,13,7.336646,9.420421,0.15,1,Intervention
+High Industrial Emissions,14,7.728368,9.845033,0.15,1,Intervention
+High Industrial Emissions,15,8.108337,10.255467,0.15,1,Intervention
+High Industrial Emissions,16,8.476909,10.652092,0.15,1,Intervention
+High Industrial Emissions,17,8.834422,11.035306,0.15,1,Intervention
+High Industrial Emissions,18,9.1812105,11.405533,0.15,1,Intervention
+High Industrial Emissions,19,9.517595,11.763205,0.15,1,Intervention
+High Industrial Emissions,20,9.843888,12.10875,0.15,1,Intervention
+High Industrial Emissions,21,10.160393,12.442597,0.15,1,Intervention
+High Industrial Emissions,22,10.359434,12.593368,0.3,2,Intervention
+High Industrial Emissions,23,10.552504,12.749031,0.3,2,Intervention
+High Industrial Emissions,24,10.73978,12.914962,0.3,2,Intervention
+High Industrial Emissions,25,10.92144,13.091426,0.3,2,Intervention
+High Industrial Emissions,26,11.09765,13.264676,0.3,2,Intervention
+High Industrial Emissions,27,11.268573,13.434168,0.3,2,Intervention
+High Industrial Emissions,28,11.434368,13.599546,0.3,2,Intervention
+High Industrial Emissions,29,11.595189,13.760589,0.3,2,Intervention
+High Industrial Emissions,30,11.751186,13.917173,0.3,2,Intervention
+High Industrial Emissions,31,11.902503,14.069249,0.3,2,Intervention
+High Industrial Emissions,32,12.049281,14.216817,0.3,2,Intervention
+High Industrial Emissions,33,12.191655,14.359917,0.3,2,Intervention
+High Industrial Emissions,34,12.329758,14.498616,0.3,2,Intervention
+High Industrial Emissions,35,12.463718,14.633001,0.3,2,Intervention
+High Industrial Emissions,36,12.593659,14.763173,0.3,2,Intervention
+High Industrial Emissions,37,12.719702,14.889241,0.3,2,Intervention
+High Industrial Emissions,38,12.841964,15.011319,0.3,2,Intervention
+High Industrial Emissions,39,12.960557,15.129528,0.3,2,Intervention
+High Industrial Emissions,40,13.075593,15.243985,0.3,2,Intervention
+High Industrial Emissions,41,13.187178,15.354812,0.3,2,Intervention
+High Industrial Emissions,42,13.295415,15.462126,0.3,2,Intervention
+High Industrial Emissions,43,13.400405,15.566045,0.3,2,Intervention
+High Industrial Emissions,44,13.502246,15.666682,0.3,2,Intervention
+High Industrial Emissions,45,13.601031,15.764151,0.3,2,Intervention
+High Industrial Emissions,46,13.696853,15.858558,0.3,2,Intervention
+High Industrial Emissions,47,13.7898,15.950008,0.3,2,Intervention
+High Industrial Emissions,48,13.879958,16.038605,0.3,2,Intervention
+High Industrial Emissions,49,13.967412,16.124445,0.3,2,Intervention
+High Industrial Emissions,50,14.052242,16.207624,0.3,2,Intervention
+High Industrial Emissions,51,14.134527,16.288235,0.3,2,Intervention
+High Industrial Emissions,52,14.214344,16.366362,0.3,2,Intervention
+High Industrial Emissions,53,14.291767,16.442095,0.3,2,Intervention
+High Industrial Emissions,54,14.366866,16.51551,0.3,2,Intervention
+High Industrial Emissions,55,14.439713,16.586689,0.3,2,Intervention
+High Industrial Emissions,56,14.510374,16.655706,0.3,2,Intervention
+High Industrial Emissions,57,14.578916,16.722635,0.3,2,Intervention
+High Industrial Emissions,58,14.645401,16.787546,0.3,2,Intervention
+High Industrial Emissions,59,14.709891,16.850502,0.3,2,Intervention
+High Industrial Emissions,60,14.772448,16.91157,0.3,2,Intervention
+High Industrial Emissions,61,14.833126,16.970812,0.3,2,Intervention
+High Industrial Emissions,62,14.891985,17.028286,0.3,2,Intervention
+High Industrial Emissions,63,14.949079,17.08405,0.3,2,Intervention
+High Industrial Emissions,64,15.004458,17.138157,0.3,2,Intervention
+High Industrial Emissions,65,14.950209,17.033133,0.45,3,Intervention
+High Industrial Emissions,66,15.005555,17.09568,0.3,2,Intervention
+High Industrial Emissions,67,14.951273,16.997158,0.45,3,Intervention
+High Industrial Emissions,68,15.006587,17.064783,0.3,2,Intervention
+High Industrial Emissions,69,14.952273,16.970284,0.45,3,Intervention
+High Industrial Emissions,70,15.007558,17.04114,0.3,2,Intervention
+High Industrial Emissions,71,14.953216,16.949272,0.45,3,Intervention
+High Industrial Emissions,72,15.0084715,17.022303,0.3,2,Intervention
+High Industrial Emissions,73,14.954102,16.932259,0.45,3,Intervention
+High Industrial Emissions,74,15.009332,17.006838,0.3,2,Intervention
+High Industrial Emissions,75,14.954936,16.918127,0.45,3,Intervention
+High Industrial Emissions,76,15.01014,16.993872,0.3,2,Intervention
+High Industrial Emissions,77,14.95572,16.906189,0.45,3,Intervention
+High Industrial Emissions,78,15.010901,16.982853,0.3,2,Intervention
+High Industrial Emissions,79,14.956458,16.895998,0.45,3,Intervention
+High Industrial Emissions,80,15.011617,16.973413,0.3,2,Intervention
+High Industrial Emissions,81,14.957152,16.887249,0.45,3,Intervention
+High Industrial Emissions,82,15.012291,16.965302,0.3,2,Intervention
+High Industrial Emissions,83,14.957807,16.879726,0.45,3,Intervention
+High Industrial Emissions,84,15.012925,16.958326,0.3,2,Intervention
+High Industrial Emissions,85,14.958421,16.873262,0.45,3,Intervention
+High Industrial Emissions,86,15.013521,16.952343,0.3,2,Intervention
+High Industrial Emissions,87,14.959,16.86773,0.45,3,Intervention
+High Industrial Emissions,88,15.014082,16.94723,0.3,2,Intervention
+High Industrial Emissions,89,14.959544,16.863012,0.45,3,Intervention
+High Industrial Emissions,90,15.01461,16.942886,0.3,2,Intervention
+High Industrial Emissions,91,14.960056,16.85902,0.45,3,Intervention
+High Industrial Emissions,92,15.015107,16.939224,0.3,2,Intervention
+High Industrial Emissions,93,14.960538,16.855667,0.45,3,Intervention
+High Industrial Emissions,94,15.015574,16.936161,0.3,2,Intervention
+High Industrial Emissions,95,14.960992,16.852879,0.45,3,Intervention
+High Industrial Emissions,96,15.016014,16.933628,0.3,2,Intervention
+High Industrial Emissions,97,14.961418,16.850586,0.45,3,Intervention
+High Industrial Emissions,98,15.016428,16.93156,0.3,2,Intervention
+High Industrial Emissions,99,14.96182,16.848726,0.45,3,Intervention
+High Industrial Emissions,100,15.016817,16.929897,0.3,2,Intervention
+Low Wind Conditions,1,0.60315186,0.97395337,0.0,0,Baseline
+Low Wind Conditions,2,1.188209,1.8777447,0.0,0,Baseline
+Low Wind Conditions,3,1.7557147,2.721323,0.0,0,Baseline
+Low Wind Conditions,4,2.306195,3.5126061,0.0,0,Baseline
+Low Wind Conditions,5,2.840161,4.257962,0.0,0,Baseline
+Low Wind Conditions,6,3.358108,4.962567,0.0,0,Baseline
+Low Wind Conditions,7,3.8605165,5.630674,0.0,0,Baseline
+Low Wind Conditions,8,4.3478527,6.2658153,0.0,0,Baseline
+Low Wind Conditions,9,4.820569,6.870957,0.0,0,Baseline
+Low Wind Conditions,10,5.2791038,7.448613,0.0,0,Baseline
+Low Wind Conditions,11,5.7238827,8.000939,0.0,0,Baseline
+Low Wind Conditions,12,6.155318,8.529798,0.0,0,Baseline
+Low Wind Conditions,13,6.57381,9.036815,0.0,0,Baseline
+Low Wind Conditions,14,6.979748,9.523419,0.0,0,Baseline
+Low Wind Conditions,15,7.373507,9.990878,0.0,0,Baseline
+Low Wind Conditions,16,7.7554536,10.440325,0.0,0,Baseline
+Low Wind Conditions,17,8.125942,10.872774,0.0,0,Baseline
+Low Wind Conditions,18,8.485315,11.289146,0.0,0,Baseline
+Low Wind Conditions,19,8.833908,11.690277,0.0,0,Baseline
+Low Wind Conditions,20,9.172043,12.076928,0.0,0,Baseline
+Low Wind Conditions,21,9.500033,12.449801,0.0,0,Baseline
+Low Wind Conditions,22,9.818184,12.809542,0.0,0,Baseline
+Low Wind Conditions,23,10.12679,13.156746,0.0,0,Baseline
+Low Wind Conditions,24,10.426138,13.491969,0.0,0,Baseline
+Low Wind Conditions,25,10.716506,13.815727,0.0,0,Baseline
+Low Wind Conditions,26,10.998162,14.128502,0.0,0,Baseline
+Low Wind Conditions,27,11.27137,14.430747,0.0,0,Baseline
+Low Wind Conditions,28,11.536381,14.722885,0.0,0,Baseline
+Low Wind Conditions,29,11.793441,15.005317,0.0,0,Baseline
+Low Wind Conditions,30,12.042789,15.2784195,0.0,0,Baseline
+Low Wind Conditions,31,12.2846575,15.542549,0.0,0,Baseline
+Low Wind Conditions,32,12.51927,15.798043,0.0,0,Baseline
+Low Wind Conditions,33,12.746843,16.045223,0.0,0,Baseline
+Low Wind Conditions,34,12.96759,16.284393,0.0,0,Baseline
+Low Wind Conditions,35,13.181714,16.515842,0.0,0,Baseline
+Low Wind Conditions,36,13.389415,16.739845,0.0,0,Baseline
+Low Wind Conditions,37,13.590884,16.95667,0.0,0,Baseline
+Low Wind Conditions,38,13.786309,17.166565,0.0,0,Baseline
+Low Wind Conditions,39,13.975872,17.369772,0.0,0,Baseline
+Low Wind Conditions,40,14.159747,17.566523,0.0,0,Baseline
+Low Wind Conditions,41,14.338107,17.757036,0.0,0,Baseline
+Low Wind Conditions,42,14.511115,17.941525,0.0,0,Baseline
+Low Wind Conditions,43,14.678934,18.120193,0.0,0,Baseline
+Low Wind Conditions,44,14.841718,18.293234,0.0,0,Baseline
+Low Wind Conditions,45,14.999618,18.460838,0.0,0,Baseline
+Low Wind Conditions,46,15.1527815,18.623184,0.0,0,Baseline
+Low Wind Conditions,47,15.30135,18.780445,0.0,0,Baseline
+Low Wind Conditions,48,15.445461,18.932789,0.0,0,Baseline
+Low Wind Conditions,49,15.585249,19.080378,0.0,0,Baseline
+Low Wind Conditions,50,15.720843,19.223366,0.0,0,Baseline
+Low Wind Conditions,51,15.85237,19.361902,0.0,0,Baseline
+Low Wind Conditions,52,15.979951,19.496132,0.0,0,Baseline
+Low Wind Conditions,53,16.103704,19.626194,0.0,0,Baseline
+Low Wind Conditions,54,16.223745,19.752222,0.0,0,Baseline
+Low Wind Conditions,55,16.340183,19.874344,0.0,0,Baseline
+Low Wind Conditions,56,16.45313,19.992687,0.0,0,Baseline
+Low Wind Conditions,57,16.562689,20.107372,0.0,0,Baseline
+Low Wind Conditions,58,16.668959,20.218515,0.0,0,Baseline
+Low Wind Conditions,59,16.772043,20.32623,0.0,0,Baseline
+Low Wind Conditions,60,16.872032,20.430622,0.0,0,Baseline
+Low Wind Conditions,61,16.969025,20.5318,0.0,0,Baseline
+Low Wind Conditions,62,17.063105,20.629862,0.0,0,Baseline
+Low Wind Conditions,63,17.154364,20.72491,0.0,0,Baseline
+Low Wind Conditions,64,17.242884,20.817038,0.0,0,Baseline
+Low Wind Conditions,65,17.32875,20.906334,0.0,0,Baseline
+Low Wind Conditions,66,17.412039,20.992893,0.0,0,Baseline
+Low Wind Conditions,67,17.49283,21.076796,0.0,0,Baseline
+Low Wind Conditions,68,17.571198,21.158129,0.0,0,Baseline
+Low Wind Conditions,69,17.647213,21.23697,0.0,0,Baseline
+Low Wind Conditions,70,17.720947,21.3134,0.0,0,Baseline
+Low Wind Conditions,71,17.79247,21.387491,0.0,0,Baseline
+Low Wind Conditions,72,17.861849,21.459318,0.0,0,Baseline
+Low Wind Conditions,73,17.929146,21.528952,0.0,0,Baseline
+Low Wind Conditions,74,17.994423,21.596457,0.0,0,Baseline
+Low Wind Conditions,75,18.057743,21.661903,0.0,0,Baseline
+Low Wind Conditions,76,18.119162,21.725353,0.0,0,Baseline
+Low Wind Conditions,77,18.17874,21.786867,0.0,0,Baseline
+Low Wind Conditions,78,18.236528,21.846508,0.0,0,Baseline
+Low Wind Conditions,79,18.292583,21.904331,0.0,0,Baseline
+Low Wind Conditions,80,18.346958,21.960396,0.0,0,Baseline
+Low Wind Conditions,81,18.399702,22.014751,0.0,0,Baseline
+Low Wind Conditions,82,18.450863,22.067455,0.0,0,Baseline
+Low Wind Conditions,83,18.500488,22.118557,0.0,0,Baseline
+Low Wind Conditions,84,18.548626,22.168104,0.0,0,Baseline
+Low Wind Conditions,85,18.595318,22.216146,0.0,0,Baseline
+Low Wind Conditions,86,18.640612,22.262728,0.0,0,Baseline
+Low Wind Conditions,87,18.684544,22.307898,0.0,0,Baseline
+Low Wind Conditions,88,18.72716,22.351694,0.0,0,Baseline
+Low Wind Conditions,89,18.768497,22.394163,0.0,0,Baseline
+Low Wind Conditions,90,18.808594,22.435343,0.0,0,Baseline
+Low Wind Conditions,91,18.847488,22.475273,0.0,0,Baseline
+Low Wind Conditions,92,18.885216,22.513994,0.0,0,Baseline
+Low Wind Conditions,93,18.92181,22.55154,0.0,0,Baseline
+Low Wind Conditions,94,18.957308,22.58795,0.0,0,Baseline
+Low Wind Conditions,95,18.991741,22.623257,0.0,0,Baseline
+Low Wind Conditions,96,19.02514,22.657495,0.0,0,Baseline
+Low Wind Conditions,97,19.057537,22.690695,0.0,0,Baseline
+Low Wind Conditions,98,19.088964,22.72289,0.0,0,Baseline
+Low Wind Conditions,99,19.119446,22.754112,0.0,0,Baseline
+Low Wind Conditions,100,19.149015,22.78439,0.0,0,Baseline
+Low Wind Conditions,1,0.60315186,0.97395337,0.0,0,Intervention
+Low Wind Conditions,2,1.188209,1.8777447,0.0,0,Intervention
+Low Wind Conditions,3,1.7557147,2.721323,0.0,0,Intervention
+Low Wind Conditions,4,2.306195,3.5126061,0.0,0,Intervention
+Low Wind Conditions,5,2.840161,4.257962,0.0,0,Intervention
+Low Wind Conditions,6,3.358108,4.962567,0.0,0,Intervention
+Low Wind Conditions,7,3.8605165,5.630674,0.0,0,Intervention
+Low Wind Conditions,8,4.3478527,6.2658153,0.0,0,Intervention
+Low Wind Conditions,9,4.820569,6.870957,0.0,0,Intervention
+Low Wind Conditions,10,5.2791038,7.448613,0.0,0,Intervention
+Low Wind Conditions,11,5.63341,7.8548465,0.15,1,Intervention
+Low Wind Conditions,12,5.9770865,8.2481365,0.15,1,Intervention
+Low Wind Conditions,13,6.310453,8.628616,0.15,1,Intervention
+Low Wind Conditions,14,6.6338186,8.996528,0.15,1,Intervention
+Low Wind Conditions,15,6.947483,9.352184,0.15,1,Intervention
+Low Wind Conditions,16,7.2517376,9.695939,0.15,1,Intervention
+Low Wind Conditions,17,7.5468645,10.028173,0.15,1,Intervention
+Low Wind Conditions,18,7.8331375,10.349275,0.15,1,Intervention
+Low Wind Conditions,19,8.110823,10.659634,0.15,1,Intervention
+Low Wind Conditions,20,8.380177,10.959637,0.15,1,Intervention
+Low Wind Conditions,21,8.641451,11.2496605,0.15,1,Intervention
+Low Wind Conditions,22,8.894886,11.530072,0.15,1,Intervention
+Low Wind Conditions,23,9.140718,11.801224,0.15,1,Intervention
+Low Wind Conditions,24,9.379176,12.063457,0.15,1,Intervention
+Low Wind Conditions,25,9.61048,12.317095,0.15,1,Intervention
+Low Wind Conditions,26,9.834845,12.562453,0.15,1,Intervention
+Low Wind Conditions,27,10.052479,12.79983,0.15,1,Intervention
+Low Wind Conditions,28,10.17311,12.88342,0.3,2,Intervention
+Low Wind Conditions,29,10.290123,12.970114,0.3,2,Intervention
+Low Wind Conditions,30,10.4036255,13.0586815,0.3,2,Intervention
+Low Wind Conditions,31,10.513723,13.148188,0.3,2,Intervention
+Low Wind Conditions,32,10.620518,13.237918,0.3,2,Intervention
+Low Wind Conditions,33,10.724109,13.327326,0.3,2,Intervention
+Low Wind Conditions,34,10.824592,13.415997,0.3,2,Intervention
+Low Wind Conditions,35,10.92206,13.503611,0.3,2,Intervention
+Low Wind Conditions,36,11.016604,13.589928,0.3,2,Intervention
+Low Wind Conditions,37,11.108313,13.674767,0.3,2,Intervention
+Low Wind Conditions,38,11.197269,13.757992,0.3,2,Intervention
+Low Wind Conditions,39,11.283558,13.839505,0.3,2,Intervention
+Low Wind Conditions,40,11.367257,13.919238,0.3,2,Intervention
+Low Wind Conditions,41,11.448446,13.997141,0.3,2,Intervention
+Low Wind Conditions,42,11.527199,14.073187,0.3,2,Intervention
+Low Wind Conditions,43,11.603589,14.147361,0.3,2,Intervention
+Low Wind Conditions,44,11.677688,14.21966,0.3,2,Intervention
+Low Wind Conditions,45,11.749563,14.29009,0.3,2,Intervention
+Low Wind Conditions,46,11.819283,14.358665,0.3,2,Intervention
+Low Wind Conditions,47,11.88691,14.4254055,0.3,2,Intervention
+Low Wind Conditions,48,11.95251,14.4903345,0.3,2,Intervention
+Low Wind Conditions,49,12.016141,14.553481,0.3,2,Intervention
+Low Wind Conditions,50,12.077863,14.614876,0.3,2,Intervention
+Low Wind Conditions,51,12.137733,14.674552,0.3,2,Intervention
+Low Wind Conditions,52,12.195807,14.732545,0.3,2,Intervention
+Low Wind Conditions,53,12.252139,14.78889,0.3,2,Intervention
+Low Wind Conditions,54,12.306782,14.843624,0.3,2,Intervention
+Low Wind Conditions,55,12.359784,14.896786,0.3,2,Intervention
+Low Wind Conditions,56,12.411197,14.948413,0.3,2,Intervention
+Low Wind Conditions,57,12.461067,14.998544,0.3,2,Intervention
+Low Wind Conditions,58,12.509441,15.047215,0.3,2,Intervention
+Low Wind Conditions,59,12.556365,15.094466,0.3,2,Intervention
+Low Wind Conditions,60,12.60188,15.140333,0.3,2,Intervention
+Low Wind Conditions,61,12.646029,15.1848545,0.3,2,Intervention
+Low Wind Conditions,62,12.688855,15.228066,0.3,2,Intervention
+Low Wind Conditions,63,12.730396,15.270004,0.3,2,Intervention
+Low Wind Conditions,64,12.77069,15.310703,0.3,2,Intervention
+Low Wind Conditions,65,12.809776,15.350198,0.3,2,Intervention
+Low Wind Conditions,66,12.847689,15.388523,0.3,2,Intervention
+Low Wind Conditions,67,12.884464,15.425713,0.3,2,Intervention
+Low Wind Conditions,68,12.920136,15.461797,0.3,2,Intervention
+Low Wind Conditions,69,12.954739,15.496808,0.3,2,Intervention
+Low Wind Conditions,70,12.988303,15.530778,0.3,2,Intervention
+Low Wind Conditions,71,13.020861,15.563737,0.3,2,Intervention
+Low Wind Conditions,72,13.052441,15.595714,0.3,2,Intervention
+Low Wind Conditions,73,13.083074,15.626738,0.3,2,Intervention
+Low Wind Conditions,74,13.112788,15.656835,0.3,2,Intervention
+Low Wind Conditions,75,13.14161,15.686034,0.3,2,Intervention
+Low Wind Conditions,76,13.169568,15.714362,0.3,2,Intervention
+Low Wind Conditions,77,13.196688,15.741843,0.3,2,Intervention
+Low Wind Conditions,78,13.222994,15.768503,0.3,2,Intervention
+Low Wind Conditions,79,13.248509,15.794367,0.3,2,Intervention
+Low Wind Conditions,80,13.273261,15.819456,0.3,2,Intervention
+Low Wind Conditions,81,13.297269,15.843796,0.3,2,Intervention
+Low Wind Conditions,82,13.320558,15.867406,0.3,2,Intervention
+Low Wind Conditions,83,13.343147,15.89031,0.3,2,Intervention
+Low Wind Conditions,84,13.365059,15.91253,0.3,2,Intervention
+Low Wind Conditions,85,13.386313,15.934083,0.3,2,Intervention
+Low Wind Conditions,86,13.40693,15.954991,0.3,2,Intervention
+Low Wind Conditions,87,13.4269285,15.975273,0.3,2,Intervention
+Low Wind Conditions,88,13.446327,15.994948,0.3,2,Intervention
+Low Wind Conditions,89,13.465143,16.014032,0.3,2,Intervention
+Low Wind Conditions,90,13.483396,16.032547,0.3,2,Intervention
+Low Wind Conditions,91,13.5011,16.050505,0.3,2,Intervention
+Low Wind Conditions,92,13.518273,16.067926,0.3,2,Intervention
+Low Wind Conditions,93,13.534931,16.084824,0.3,2,Intervention
+Low Wind Conditions,94,13.551089,16.101215,0.3,2,Intervention
+Low Wind Conditions,95,13.566763,16.117115,0.3,2,Intervention
+Low Wind Conditions,96,13.581966,16.13254,0.3,2,Intervention
+Low Wind Conditions,97,13.596714,16.147501,0.3,2,Intervention
+Low Wind Conditions,98,13.611019,16.162014,0.3,2,Intervention
+Low Wind Conditions,99,13.624894,16.17609,0.3,2,Intervention
+Low Wind Conditions,100,13.638354,16.189745,0.3,2,Intervention
+High Wind Conditions,1,0.60315186,0.9221102,0.0,0,Baseline
+High Wind Conditions,2,1.188209,1.7524133,0.0,0,Baseline
+High Wind Conditions,3,1.7557147,2.516756,0.0,0,Baseline
+High Wind Conditions,4,2.306195,3.2311335,0.0,0,Baseline
+High Wind Conditions,5,2.840161,3.9057276,0.0,0,Baseline
+High Wind Conditions,6,3.358108,4.547224,0.0,0,Baseline
+High Wind Conditions,7,3.8605165,5.1601624,0.0,0,Baseline
+High Wind Conditions,8,4.3478527,5.7477365,0.0,0,Baseline
+High Wind Conditions,9,4.820569,6.3122745,0.0,0,Baseline
+High Wind Conditions,10,5.2791038,6.862188,0.0,0,Baseline
+High Wind Conditions,11,5.7238827,7.397766,0.0,0,Baseline
+High Wind Conditions,12,6.155318,7.9132094,0.0,0,Baseline
+High Wind Conditions,13,6.57381,8.40974,0.0,0,Baseline
+High Wind Conditions,14,6.979748,8.88841,0.0,0,Baseline
+High Wind Conditions,15,7.373507,9.350127,0.0,0,Baseline
+High Wind Conditions,16,7.7554536,9.795689,0.0,0,Baseline
+High Wind Conditions,17,8.125942,10.225802,0.0,0,Baseline
+High Wind Conditions,18,8.485315,10.6411,0.0,0,Baseline
+High Wind Conditions,19,8.833908,11.042161,0.0,0,Baseline
+High Wind Conditions,20,9.172043,11.429516,0.0,0,Baseline
+High Wind Conditions,21,9.500033,11.803664,0.0,0,Baseline
+High Wind Conditions,22,9.818184,12.165072,0.0,0,Baseline
+High Wind Conditions,23,10.12679,12.514189,0.0,0,Baseline
+High Wind Conditions,24,10.426138,12.85144,0.0,0,Baseline
+High Wind Conditions,25,10.716506,13.17724,0.0,0,Baseline
+High Wind Conditions,26,10.998162,13.491989,0.0,0,Baseline
+High Wind Conditions,27,11.27137,13.796075,0.0,0,Baseline
+High Wind Conditions,28,11.536381,14.089875,0.0,0,Baseline
+High Wind Conditions,29,11.793441,14.373757,0.0,0,Baseline
+High Wind Conditions,30,12.042789,14.64808,0.0,0,Baseline
+High Wind Conditions,31,12.2846575,14.91319,0.0,0,Baseline
+High Wind Conditions,32,12.51927,15.169428,0.0,0,Baseline
+High Wind Conditions,33,12.746843,15.417121,0.0,0,Baseline
+High Wind Conditions,34,12.96759,15.656588,0.0,0,Baseline
+High Wind Conditions,35,13.181714,15.888137,0.0,0,Baseline
+High Wind Conditions,36,13.389415,16.112068,0.0,0,Baseline
+High Wind Conditions,37,13.590884,16.328667,0.0,0,Baseline
+High Wind Conditions,38,13.786309,16.53821,0.0,0,Baseline
+High Wind Conditions,39,13.975872,16.740965,0.0,0,Baseline
+High Wind Conditions,40,14.159747,16.937187,0.0,0,Baseline
+High Wind Conditions,41,14.338107,17.127123,0.0,0,Baseline
+High Wind Conditions,42,14.511115,17.311007,0.0,0,Baseline
+High Wind Conditions,43,14.678934,17.489061,0.0,0,Baseline
+High Wind Conditions,44,14.841718,17.661505,0.0,0,Baseline
+High Wind Conditions,45,14.999618,17.828543,0.0,0,Baseline
+High Wind Conditions,46,15.1527815,17.99037,0.0,0,Baseline
+High Wind Conditions,47,15.30135,18.147171,0.0,0,Baseline
+High Wind Conditions,48,15.445461,18.299128,0.0,0,Baseline
+High Wind Conditions,49,15.585249,18.44641,0.0,0,Baseline
+High Wind Conditions,50,15.720843,18.589176,0.0,0,Baseline
+High Wind Conditions,51,15.85237,18.727583,0.0,0,Baseline
+High Wind Conditions,52,15.979951,18.86178,0.0,0,Baseline
+High Wind Conditions,53,16.103704,18.991903,0.0,0,Baseline
+High Wind Conditions,54,16.223745,19.118092,0.0,0,Baseline
+High Wind Conditions,55,16.340183,19.240469,0.0,0,Baseline
+High Wind Conditions,56,16.45313,19.35916,0.0,0,Baseline
+High Wind Conditions,57,16.562689,19.47428,0.0,0,Baseline
+High Wind Conditions,58,16.668959,19.585943,0.0,0,Baseline
+High Wind Conditions,59,16.772043,19.694256,0.0,0,Baseline
+High Wind Conditions,60,16.872032,19.79932,0.0,0,Baseline
+High Wind Conditions,61,16.969025,19.901236,0.0,0,Baseline
+High Wind Conditions,62,17.063105,20.000097,0.0,0,Baseline
+High Wind Conditions,63,17.154364,20.095999,0.0,0,Baseline
+High Wind Conditions,64,17.242884,20.189024,0.0,0,Baseline
+High Wind Conditions,65,17.32875,20.27926,0.0,0,Baseline
+High Wind Conditions,66,17.412039,20.36679,0.0,0,Baseline
+High Wind Conditions,67,17.49283,20.451694,0.0,0,Baseline
+High Wind Conditions,68,17.571198,20.534046,0.0,0,Baseline
+High Wind Conditions,69,17.647213,20.613922,0.0,0,Baseline
+High Wind Conditions,70,17.720947,20.691393,0.0,0,Baseline
+High Wind Conditions,71,17.79247,20.76653,0.0,0,Baseline
+High Wind Conditions,72,17.861849,20.8394,0.0,0,Baseline
+High Wind Conditions,73,17.929146,20.910069,0.0,0,Baseline
+High Wind Conditions,74,17.994423,20.978601,0.0,0,Baseline
+High Wind Conditions,75,18.057743,21.04506,0.0,0,Baseline
+High Wind Conditions,76,18.119162,21.109503,0.0,0,Baseline
+High Wind Conditions,77,18.17874,21.171991,0.0,0,Baseline
+High Wind Conditions,78,18.236528,21.232582,0.0,0,Baseline
+High Wind Conditions,79,18.292583,21.29133,0.0,0,Baseline
+High Wind Conditions,80,18.346958,21.34829,0.0,0,Baseline
+High Wind Conditions,81,18.399702,21.403517,0.0,0,Baseline
+High Wind Conditions,82,18.450863,21.457058,0.0,0,Baseline
+High Wind Conditions,83,18.500488,21.508966,0.0,0,Baseline
+High Wind Conditions,84,18.548626,21.55929,0.0,0,Baseline
+High Wind Conditions,85,18.595318,21.608078,0.0,0,Baseline
+High Wind Conditions,86,18.640612,21.655373,0.0,0,Baseline
+High Wind Conditions,87,18.684544,21.701221,0.0,0,Baseline
+High Wind Conditions,88,18.72716,21.745668,0.0,0,Baseline
+High Wind Conditions,89,18.768497,21.788755,0.0,0,Baseline
+High Wind Conditions,90,18.808594,21.830524,0.0,0,Baseline
+High Wind Conditions,91,18.847488,21.871014,0.0,0,Baseline
+High Wind Conditions,92,18.885216,21.910265,0.0,0,Baseline
+High Wind Conditions,93,18.92181,21.948315,0.0,0,Baseline
+High Wind Conditions,94,18.957308,21.985199,0.0,0,Baseline
+High Wind Conditions,95,18.991741,22.020954,0.0,0,Baseline
+High Wind Conditions,96,19.02514,22.055616,0.0,0,Baseline
+High Wind Conditions,97,19.057537,22.089218,0.0,0,Baseline
+High Wind Conditions,98,19.088964,22.121792,0.0,0,Baseline
+High Wind Conditions,99,19.119446,22.15337,0.0,0,Baseline
+High Wind Conditions,100,19.149015,22.183983,0.0,0,Baseline
+High Wind Conditions,1,0.60315186,0.9221102,0.0,0,Intervention
+High Wind Conditions,2,1.188209,1.7524133,0.0,0,Intervention
+High Wind Conditions,3,1.7557147,2.516756,0.0,0,Intervention
+High Wind Conditions,4,2.306195,3.2311335,0.0,0,Intervention
+High Wind Conditions,5,2.840161,3.9057276,0.0,0,Intervention
+High Wind Conditions,6,3.358108,4.547224,0.0,0,Intervention
+High Wind Conditions,7,3.8605165,5.1601624,0.0,0,Intervention
+High Wind Conditions,8,4.3478527,5.7477365,0.0,0,Intervention
+High Wind Conditions,9,4.820569,6.3122745,0.0,0,Intervention
+High Wind Conditions,10,5.2791038,6.862188,0.0,0,Intervention
+High Wind Conditions,11,5.63341,7.273296,0.15,1,Intervention
+High Wind Conditions,12,5.9770865,7.6685224,0.15,1,Intervention
+High Wind Conditions,13,6.310453,8.050093,0.15,1,Intervention
+High Wind Conditions,14,6.6338186,8.419231,0.15,1,Intervention
+High Wind Conditions,15,6.947483,8.776644,0.15,1,Intervention
+High Wind Conditions,16,7.2517376,9.122773,0.15,1,Intervention
+High Wind Conditions,17,7.5468645,9.457938,0.15,1,Intervention
+High Wind Conditions,18,7.8331375,9.782401,0.15,1,Intervention
+High Wind Conditions,19,8.110823,10.096404,0.15,1,Intervention
+High Wind Conditions,20,8.380177,10.400188,0.15,1,Intervention
+High Wind Conditions,21,8.641451,10.693999,0.15,1,Intervention
+High Wind Conditions,22,8.894886,10.978091,0.15,1,Intervention
+High Wind Conditions,23,9.140718,11.2527275,0.15,1,Intervention
+High Wind Conditions,24,9.379176,11.518179,0.15,1,Intervention
+High Wind Conditions,25,9.61048,11.774722,0.15,1,Intervention
+High Wind Conditions,26,9.834845,12.022636,0.15,1,Intervention
+High Wind Conditions,27,10.052479,12.262205,0.15,1,Intervention
+High Wind Conditions,28,10.17311,12.36924,0.3,2,Intervention
+High Wind Conditions,29,10.290123,12.472747,0.3,2,Intervention
+High Wind Conditions,30,10.4036255,12.574005,0.3,2,Intervention
+High Wind Conditions,31,10.513723,12.673463,0.3,2,Intervention
+High Wind Conditions,32,10.620518,12.771183,0.3,2,Intervention
+High Wind Conditions,33,10.724109,12.867076,0.3,2,Intervention
+High Wind Conditions,34,10.824592,12.961007,0.3,2,Intervention
+High Wind Conditions,35,10.92206,13.052852,0.3,2,Intervention
+High Wind Conditions,36,11.016604,13.142512,0.3,2,Intervention
+High Wind Conditions,37,11.108313,13.229926,0.3,2,Intervention
+High Wind Conditions,38,11.197269,13.315063,0.3,2,Intervention
+High Wind Conditions,39,11.283558,13.39792,0.3,2,Intervention
+High Wind Conditions,40,11.367257,13.478514,0.3,2,Intervention
+High Wind Conditions,41,11.448446,13.556883,0.3,2,Intervention
+High Wind Conditions,42,11.527199,13.633073,0.3,2,Intervention
+High Wind Conditions,43,11.603589,13.70714,0.3,2,Intervention
+High Wind Conditions,44,11.677688,13.779147,0.3,2,Intervention
+High Wind Conditions,45,11.749563,13.849157,0.3,2,Intervention
+High Wind Conditions,46,11.819283,13.917234,0.3,2,Intervention
+High Wind Conditions,47,11.88691,13.983444,0.3,2,Intervention
+High Wind Conditions,48,11.95251,14.047847,0.3,2,Intervention
+High Wind Conditions,49,12.016141,14.110503,0.3,2,Intervention
+High Wind Conditions,50,12.077863,14.17147,0.3,2,Intervention
+High Wind Conditions,51,12.137733,14.2308,0.3,2,Intervention
+High Wind Conditions,52,12.195807,14.288543,0.3,2,Intervention
+High Wind Conditions,53,12.252139,14.344747,0.3,2,Intervention
+High Wind Conditions,54,12.306782,14.399454,0.3,2,Intervention
+High Wind Conditions,55,12.359784,14.452706,0.3,2,Intervention
+High Wind Conditions,56,12.411197,14.50454,0.3,2,Intervention
+High Wind Conditions,57,12.461067,14.554993,0.3,2,Intervention
+High Wind Conditions,58,12.509441,14.604095,0.3,2,Intervention
+High Wind Conditions,59,12.556365,14.651879,0.3,2,Intervention
+High Wind Conditions,60,12.60188,14.698376,0.3,2,Intervention
+High Wind Conditions,61,12.646029,14.743609,0.3,2,Intervention
+High Wind Conditions,62,12.688855,14.78761,0.3,2,Intervention
+High Wind Conditions,63,12.730396,14.830402,0.3,2,Intervention
+High Wind Conditions,64,12.77069,14.87201,0.3,2,Intervention
+High Wind Conditions,65,12.809776,14.912459,0.3,2,Intervention
+High Wind Conditions,66,12.847689,14.951773,0.3,2,Intervention
+High Wind Conditions,67,12.884464,14.989974,0.3,2,Intervention
+High Wind Conditions,68,12.920136,15.027086,0.3,2,Intervention
+High Wind Conditions,69,12.954739,15.063132,0.3,2,Intervention
+High Wind Conditions,70,12.988303,15.098136,0.3,2,Intervention
+High Wind Conditions,71,13.020861,15.132118,0.3,2,Intervention
+High Wind Conditions,72,13.052441,15.165103,0.3,2,Intervention
+High Wind Conditions,73,13.083074,15.197114,0.3,2,Intervention
+High Wind Conditions,74,13.112788,15.228171,0.3,2,Intervention
+High Wind Conditions,75,13.14161,15.258301,0.3,2,Intervention
+High Wind Conditions,76,13.169568,15.287522,0.3,2,Intervention
+High Wind Conditions,77,13.196688,15.315861,0.3,2,Intervention
+High Wind Conditions,78,13.222994,15.343337,0.3,2,Intervention
+High Wind Conditions,79,13.248509,15.369974,0.3,2,Intervention
+High Wind Conditions,80,13.273261,15.395796,0.3,2,Intervention
+High Wind Conditions,81,13.297269,15.420823,0.3,2,Intervention
+High Wind Conditions,82,13.320558,15.445078,0.3,2,Intervention
+High Wind Conditions,83,13.343147,15.468582,0.3,2,Intervention
+High Wind Conditions,84,13.365059,15.491359,0.3,2,Intervention
+High Wind Conditions,85,13.386313,15.513427,0.3,2,Intervention
+High Wind Conditions,86,13.40693,15.534809,0.3,2,Intervention
+High Wind Conditions,87,13.4269285,15.555526,0.3,2,Intervention
+High Wind Conditions,88,13.446327,15.575597,0.3,2,Intervention
+High Wind Conditions,89,13.465143,15.595042,0.3,2,Intervention
+High Wind Conditions,90,13.483396,15.613881,0.3,2,Intervention
+High Wind Conditions,91,13.5011,15.6321335,0.3,2,Intervention
+High Wind Conditions,92,13.518273,15.649817,0.3,2,Intervention
+High Wind Conditions,93,13.534931,15.66695,0.3,2,Intervention
+High Wind Conditions,94,13.551089,15.683551,0.3,2,Intervention
+High Wind Conditions,95,13.566763,15.699636,0.3,2,Intervention
+High Wind Conditions,96,13.581966,15.715222,0.3,2,Intervention
+High Wind Conditions,97,13.596714,15.730326,0.3,2,Intervention
+High Wind Conditions,98,13.611019,15.744962,0.3,2,Intervention
+High Wind Conditions,99,13.624894,15.759147,0.3,2,Intervention
+High Wind Conditions,100,13.638354,15.772894,0.3,2,Intervention
