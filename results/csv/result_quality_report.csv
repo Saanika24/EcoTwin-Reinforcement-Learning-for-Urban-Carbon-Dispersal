@@ -1,0 +1,15 @@
+file,rows,columns,missing_values,duplicate_rows,infinite_values,empty_columns,status,details
+baseline_results.csv,100,5,0,0,0,0,PASS,No issues detected
+evaluation_metrics.csv,1,5,0,0,0,0,PASS,No issues detected
+intervention_results.csv,100,5,0,0,0,0,PASS,No issues detected
+mitigation_detailed_results.csv,120,6,0,0,0,0,PASS,No issues detected
+mitigation_summary.csv,4,7,0,0,0,0,PASS,No issues detected
+results\csv\model_validation_results.csv,80,11,80,0,0,1,REVIEW,Missing values; Completely empty columns
+results\csv\model_validation_summary.csv,1,2,0,0,0,0,PASS,No issues detected
+scenario_detailed_results.csv,1000,7,0,0,0,0,PASS,No issues detected
+scenario_evaluation_results.csv,5,6,0,0,0,0,PASS,No issues detected
+spatial_hotspot_detailed_results.csv,40,11,0,0,0,0,PASS,No issues detected
+spatial_hotspot_summary.csv,2,11,0,0,0,0,PASS,No issues detected
+statistical_evaluation_results.csv,30,9,0,0,0,0,PASS,No issues detected
+statistical_evaluation_summary.csv,8,5,0,0,0,0,PASS,No issues detected
+urban_carbon_hotspots.csv,20,5,0,0,0,0,PASS,No issues detected
