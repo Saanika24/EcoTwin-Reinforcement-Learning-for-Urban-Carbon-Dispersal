@@ -1,0 +1,28 @@
+{
+  "experiment": "ecotwin_sim",
+  "seed": 42,
+  "config_hash": "02a25b851a97",
+  "config": {
+    "grid_size": 10,
+    "steps": 50,
+    "mitigation": 0.3,
+    "scenario": "normal"
+  },
+  "metrics": {
+    "carbon_concentration": {
+      "count": 5,
+      "mean": 11.02,
+      "min": 9.7,
+      "max": 12.5,
+      "range": 2.8000000000000007
+    },
+    "scenario": "normal",
+    "mitigation": 0.3
+  },
+  "elapsed_sec": 6.120000034570694e-05,
+  "recorded_at_utc": "2026-12-30T04:05:10.930240+00:00",
+  "env": {
+    "python": "3.15.2",
+    "os": "Windows"
+  }
+}
